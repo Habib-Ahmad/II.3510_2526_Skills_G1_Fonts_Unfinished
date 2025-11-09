@@ -52,7 +52,7 @@ fun II3510_2526_Skills_G1_FontsTheme(
 
     MaterialTheme(
         colorScheme = colorScheme,
-        typography = Typography,
+        typography = AppTypography,
         content = content
     )
 }
